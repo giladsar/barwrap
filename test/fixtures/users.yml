@@ -1,0 +1,23 @@
+<%
+password = Devise::Encryptor.digest(User, 'password')
+%>
+regular:
+  email: regular@example.com
+  encrypted_password: <%= password %>
+  first_name: Regular
+  last_name: User
+  username: regular
+
+friend_one:
+  email: friend1@example.com
+  encrypted_password: <%= password %>
+  first_name: Friend
+  last_name: One
+  username: friend_one
+
+friend_two:
+  email: friend2@example.com
+  encrypted_password: <%= password %>
+  first_name: Friend
+  last_name: Two
+  username: friend_two

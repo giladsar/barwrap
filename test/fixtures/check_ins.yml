@@ -1,0 +1,13 @@
+friend_one_recent:
+  user: friend_one
+  place: club_house
+  comment: Most recent update
+  created_at: 2024-01-01 10:00:00
+  updated_at: 2024-01-01 10:00:00
+
+friend_two_older:
+  user: friend_two
+  place: moon_bar
+  comment: Older update
+  created_at: 2024-01-01 09:00:00
+  updated_at: 2024-01-01 09:00:00
