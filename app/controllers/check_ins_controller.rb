@@ -42,13 +42,11 @@ class CheckInsController < ApplicationController
   def index
     if params[:filtered] == "true"
       @user_follows = current_user.followings
-      @checkins = []
-
-      @user_follows.each do |friend|
-        @checkins << friend.check_ins.to_a
+      @checkins = @user_follows.flat_map do |friend|
+        friend.check_ins.to_a
       end
-      @checkins.flatten!
-      @checkins.sort_by(&:created_at).reverse
+      @checkins.sort_by!(&:created_at)
+      @checkins.reverse!
     else
       @checkins = CheckIn.all.sort_by(&:created_at).reverse
     end

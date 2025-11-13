@@ -1,0 +1,7 @@
+regular_follows_friend_one:
+  follower: regular
+  following: friend_one
+
+regular_follows_friend_two:
+  follower: regular
+  following: friend_two

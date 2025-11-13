@@ -1,0 +1,11 @@
+club_house:
+  name: Club House
+  location: 1 Main St
+  description: A fun place
+  place_type: Bar
+
+moon_bar:
+  name: Moon Bar
+  location: 99 Side St
+  description: Another fun place
+  place_type: Bar
